@@ -1,0 +1,47 @@
+[
+  {
+    "_id": "69b4f2a08ee47e859450794c",
+    "sender_id": "69b282ae9636dedfe96bad40",
+    "receiver_id": "69b280139636dedfe96bad1e",
+    "sender_account": "100010000001",
+    "receiver_account": "100010000000",
+    "amount": 200,
+    "bank_involved": "Punjab National Bank",
+    "transaction_id": "TXN4C54866022B5",
+    "status": "success",
+    "auth_verified": true,
+    "timestamp": "2026-03-14T05:31:12.925Z",
+    "description": "bill",
+    "__v": 0
+  },
+  {
+    "_id": "69b4f46a8ee47e85945079f1",
+    "sender_id": "69b280139636dedfe96bad1e",
+    "receiver_id": "69b282ae9636dedfe96bad40",
+    "sender_account": "100010000000",
+    "receiver_account": "100010000001",
+    "amount": 200,
+    "bank_involved": "State Bank of India",
+    "transaction_id": "TXNE91A4AFCCFAB",
+    "status": "success",
+    "auth_verified": true,
+    "timestamp": "2026-03-14T05:38:50.525Z",
+    "description": "water bill",
+    "__v": 0
+  },
+  {
+    "_id": "69b4f66d8ee47e8594507a6a",
+    "sender_id": "69b282ae9636dedfe96bad40",
+    "receiver_id": "69b280139636dedfe96bad1e",
+    "sender_account": "100010000001",
+    "receiver_account": "100010000000",
+    "amount": 400,
+    "bank_involved": "Punjab National Bank",
+    "transaction_id": "TXNC6CD9D589ED0",
+    "status": "success",
+    "auth_verified": true,
+    "timestamp": "2026-03-14T05:47:25.921Z",
+    "description": "food bill",
+    "__v": 0
+  }
+]
