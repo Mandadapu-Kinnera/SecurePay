@@ -1,5 +1,5 @@
 import express from 'express';
-import { connectDB } from './config/db.js';
+
 import cors from 'cors';
 import helmet from 'helmet';
 import cookieParser from 'cookie-parser';
@@ -9,8 +9,6 @@ import authRoutes from './routes/authRoutes.js';
 import userRoutes from './routes/userRoutes.js';
 import bankRoutes from './routes/bankRoutes.js';
 
-// Connect to MongoDB once early at app startup
-connectDB();
 
 const app = express();
 
